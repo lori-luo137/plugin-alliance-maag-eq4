@@ -62,3 +62,4 @@ Set the Air Band to 10kHz, boost 2 dB, and leave every other band flat for your 
 Plugin Alliance Maag EQ4 is a trademark of Plugin Alliance, and Maag is a trademark of Maag Audio. This page is an independent user interview and is not affiliated with or endorsed by the vendor.
 
 <!-- m:e10bdf57a3 -->
+
